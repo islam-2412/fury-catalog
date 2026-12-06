@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1796572433426,
+    "updated": 1796572448223,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -158,7 +158,7 @@
             "name": "IPAudio7",
             "description": "",
             "publisher": "Islam Salama",
-            "version": "r90",
+            "version": "r99",
             "order": 5,
             "visible": true,
             "featured": false,

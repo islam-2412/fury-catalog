@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1796572448223,
+    "updated": 1796727152454,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -680,9 +680,9 @@
             "package": "enigma2-plugin-skins-yassin-fhd",
             "icon": "",
             "restartGui": true,
-            "releaseId": "7aafb862-0c77-44c9-892e-e056a718f627",
+            "releaseId": "2c99bb34-1e93-49cf-bd73-4331c6b39010",
             "files": {
-                "all": "beta-package:9c886549-c647-4d92-a1b3-fe261a6a3f26/enigma2-plugin-skins-yassin-fhd_1.11-r36_all.ipk"
+                "all": "beta-package:de3de0cd-c027-42e0-8a33-61a39d07b440/enigma2-plugin-skins-yassin-fhd_1.11-r119_all__1_.ipk"
             },
             "installCommand": "",
             "commandPythonVersions": [

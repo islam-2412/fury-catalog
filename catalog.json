@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1796947034368,
+    "updated": 1796947095093,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -160,7 +160,7 @@
             "publisher": "Islam Salama",
             "version": "r99",
             "order": 5,
-            "visible": true,
+            "visible": false,
             "featured": false,
             "beta": true,
             "package": "enigma2-plugin-extensions-ipaudio7",

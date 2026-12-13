@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797161243973,
+    "updated": 1797162005826,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -696,7 +696,7 @@
             "name": "Fury-FHD",
             "description": "",
             "publisher": "",
-            "version": "r14",
+            "version": "r15",
             "order": 29,
             "visible": true,
             "featured": false,
@@ -704,9 +704,9 @@
             "package": "enigma2-plugin-skins-fury-fhd",
             "icon": "",
             "restartGui": true,
-            "releaseId": "f03c4e3f-0a0a-4693-bc04-d59cd014907c",
+            "releaseId": "39c222c8-3878-44be-a4c4-483fc97bcf0d",
             "files": {
-                "all": "beta-package:19e9304a-338e-44e3-9862-04f393b081be/enigma2-plugin-skins-fury-fhd_9.2-r14_all.ipk"
+                "all": "beta-package:9e92945b-1b45-4e37-83e8-f03bf707c534/enigma2-plugin-skins-fury-fhd_9.2-r15_all.ipk"
             },
             "installCommand": "",
             "commandPythonVersions": [

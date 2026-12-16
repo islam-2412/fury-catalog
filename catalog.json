@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797408586162,
+    "updated": 1797408624074,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -673,7 +673,7 @@
             "name": "YASSIN",
             "description": "",
             "publisher": "ISLAM",
-            "version": "r181",
+            "version": "r186",
             "order": 28,
             "visible": true,
             "featured": false,

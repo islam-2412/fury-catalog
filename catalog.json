@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797516230951,
+    "updated": 1797516262129,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -166,9 +166,9 @@
             "package": "enigma2-plugin-extensions-ipaudio7",
             "icon": "",
             "restartGui": true,
-            "releaseId": "3f9dafdf-1ac9-4655-b5b2-e5a86e76a3fd",
+            "releaseId": "8affa23a-391b-498b-9aa5-52b1d738d5ee",
             "files": {
-                "all": "beta-package:f2e34229-7514-4f6a-b7f5-8b3f86e97f7c/IPAudio7-r132.ipk"
+                "all": "beta-package:7e627b85-da30-4689-86c3-fe9b07456876/IPAudio7-r132.ipk"
             },
             "installCommand": "",
             "commandPythonVersions": [

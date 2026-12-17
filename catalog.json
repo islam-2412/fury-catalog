@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797509469142,
+    "updated": 1797516230951,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -158,7 +158,7 @@
             "name": "IPAudio7",
             "description": "",
             "publisher": "Islam Salama",
-            "version": "r100",
+            "version": "r101",
             "order": 5,
             "visible": true,
             "featured": false,
@@ -166,9 +166,9 @@
             "package": "enigma2-plugin-extensions-ipaudio7",
             "icon": "",
             "restartGui": true,
-            "releaseId": "cc4c8ea3-f3bc-48ae-a827-73d5e1a81954",
+            "releaseId": "3f9dafdf-1ac9-4655-b5b2-e5a86e76a3fd",
             "files": {
-                "all": "beta-package:8dffa146-deb3-4795-b8ba-6fccaba44509/IPAudio7-r131.ipk"
+                "all": "beta-package:f2e34229-7514-4f6a-b7f5-8b3f86e97f7c/IPAudio7-r132.ipk"
             },
             "installCommand": "",
             "commandPythonVersions": [

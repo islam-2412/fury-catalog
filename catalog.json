@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797633349455,
+    "updated": 1797633352444,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -677,7 +677,7 @@
             "publisher": "ISLAM",
             "version": "r186",
             "order": 28,
-            "visible": true,
+            "visible": false,
             "featured": false,
             "beta": true,
             "package": "enigma2-plugin-skins-yassin-fhd",

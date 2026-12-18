@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797621731951,
+    "updated": 1797621832154,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -158,7 +158,7 @@
             "name": "IPAudio7",
             "description": "",
             "publisher": "Islam Salama",
-            "version": "r101",
+            "version": "v1.0-R1",
             "order": 5,
             "visible": false,
             "featured": false,
@@ -166,10 +166,12 @@
             "package": "enigma2-plugin-extensions-ipaudio7",
             "icon": "",
             "restartGui": true,
-            "releaseId": "67290bc4-00c7-44de-ac5c-b1b74f640add",
+            "releaseId": "ebc61777-ca1d-4e98-a6b7-0883174173c4",
             "files": {
                 "arm/3.9": "beta-package:fb128807-bd8c-4260-9160-ac01749add3a/ipaudio7_3.9_arm.ipk",
-                "arm/3.13": "beta-package:31d96493-f675-499f-8e59-762410fbb5dc/ipaudio7_3.13_arm.ipk"
+                "arm/3.13": "beta-package:31d96493-f675-499f-8e59-762410fbb5dc/ipaudio7_3.13_arm.ipk",
+                "arm/3.14": "beta-package:59189afa-43b6-40d4-abcb-90a26ba926b2/ipaudio7_3.14_arm.ipk",
+                "mipsel/3.13": "beta-package:b061e46c-683e-4a44-b7f1-6c16d010852e/ipaudio7_3.13_mipsel.ipk"
             },
             "installCommand": "",
             "commandPythonVersions": [

@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797674291493,
+    "updated": 1797674304817,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -734,7 +734,7 @@
             "version": "v. 1",
             "order": 31,
             "visible": true,
-            "featured": false,
+            "featured": true,
             "beta": false,
             "package": "",
             "icon": "",

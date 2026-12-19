@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797652598508,
+    "updated": 1797657509638,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -693,28 +693,6 @@
             ],
             "screenshots": [],
             "section": ""
-        },
-        {
-            "id": "plugin-2",
-            "name": "تحديد مسار تايم شفت",
-            "description": "",
-            "publisher": "Islam Salama",
-            "version": "20",
-            "order": 30,
-            "visible": true,
-            "featured": false,
-            "beta": false,
-            "package": "",
-            "icon": "",
-            "restartGui": true,
-            "releaseId": "",
-            "files": {},
-            "installCommand": "(\nSET=/etc/enigma2/settings\nBEST=\"\"\nMAX=0\nFILE=\"\"\n\ntrap 'if [ -n \"$FILE\" ]; then rm -f \"$FILE\"; fi' EXIT\ntrap 'exit 1' INT TERM\n\necho \"======================================\"\necho \"   YASSIN AUTO TIMESHIFT V2.0\"\necho \"   AUTOMATIC STORAGE SPEED SELECTOR\"\necho \"======================================\"\n\nfor DIR in $(awk '$1~/^UUID=/ && $2~/^\\/media\\/(hdd|usb|sdcard|mmc)[0-9]*$/ {print $2}' /etc/fstab)\ndo\n    UUID=$(awk -v d=\"$DIR\" '$2==d && $1~/^UUID=/{sub(/^UUID=/,\"\",$1);print $1;exit}' /etc/fstab)\n\n    [ -n \"$UUID\" ] || continue\n\n    DEV=$(blkid | grep -F \" UUID=\\\"$UUID\\\"\" | head -n1 | cut -d: -f1)\n\n    [ -b \"$DEV\" ] || continue\n\n    echo \"--------------------------------------\"\n    echo \"DEVICE: $DEV\"\n    echo \"MOUNT:  $DIR\"\n\n    if ! awk -v d=\"$DIR\" '$2==d{ok=1} END{exit !ok}' /proc/mounts\n    then\n        echo \"Mounting storage...\"\n        mkdir -p \"$DIR\" || continue\n        mount \"$DIR\" || continue\n    fi\n\n    awk -v d=\"$DIR\" -v dev=\"$DEV\" \\\n    '$1==dev && $2==d && $4~/^rw(,|$)/{ok=1} END{exit !ok}' \\\n    /proc/mounts || continue\n\n    df -h \"$DIR\"\n\n    FREE=$(df -Pk \"$DIR\" | awk 'END{print $4}')\n\n    if [ \"${FREE:-0}\" -lt 1048576 ]; then\n        echo \"SKIP: Low free space\"\n        continue\n    fi\n\n    [ ! -L \"$DIR/timeshift\" ] || continue\n    mkdir -p \"$DIR/timeshift\" || continue\n\n    FILE=$(mktemp \"$DIR/.yassin-speed.XXXXXX\") || continue\n\n    echo \"Testing write speed (512 MB)...\"\n\n    START=$(awk '{print $1}' /proc/uptime)\n\n    if dd if=/dev/zero of=\"$FILE\" bs=1M count=512 conv=fsync 2>/dev/null\n    then\n        END=$(awk '{print $1}' /proc/uptime)\n\n        SPEED=$(awk -v a=\"$START\" -v b=\"$END\" \\\n        'BEGIN{if(b>a) printf \"%.2f\",512/(b-a);else print 0}')\n\n        echo \"WRITE SPEED: $SPEED MB/s\"\n\n        if awk -v s=\"$SPEED\" -v m=\"$MAX\" 'BEGIN{exit !(s>m)}'\n        then\n            MAX=\"$SPEED\"\n            BEST=\"$DIR\"\n        fi\n    else\n        echo \"ERROR: Write test failed\"\n    fi\n\n    rm -f \"$FILE\"\n    FILE=\"\"\ndone\n\necho \"======================================\"\n\nif [ -z \"$BEST\" ]; then\n    echo \"ERROR: No suitable storage found\"\n    exit 1\nfi\n\nTARGET=\"$BEST/timeshift/\"\n\necho \"FASTEST STORAGE: $BEST\"\necho \"WRITE SPEED: $MAX MB/s\"\necho \"TIMESHIFT: $TARGET\"\necho \"======================================\"\n\n[ -s \"$SET\" ] || exit 1\n\necho \"Stopping Enigma2...\"\ninit 4\nsleep 5\n\nif pidof enigma2 >/dev/null; then\n    echo \"ERROR: Enigma2 still running\"\n    init 3\n    exit 1\nfi\n\ncp -p \"$SET\" \"$SET.bak-timeshift-v2\" || {\n    init 3\n    exit 1\n}\n\nTMP=$(mktemp /etc/enigma2/settings.XXXXXX) || {\n    init 3\n    exit 1\n}\n\nif sed '/^config\\.timeshift\\.path=/d;/^config\\.usage\\.timeshift_path=/d' \"$SET\" > \"$TMP\" &&\n   echo \"config.timeshift.path=$TARGET\" >> \"$TMP\" &&\n   mv \"$TMP\" \"$SET\"\nthen\n    sync\n    echo \"======================================\"\n    echo \"    YASSIN TIMESHIFT SUCCESS\"\n    echo \"    STORAGE: $BEST\"\n    echo \"    SPEED: $MAX MB/s\"\n    echo \"    PATH: $TARGET\"\n    echo \"======================================\"\n    echo \"Rebooting in 5 seconds...\"\n    sleep 5\n    reboot\nelse\n    echo \"ERROR: Settings update failed\"\n    rm -f \"$TMP\"\n    init 3\nfi\n)",
-            "commandPythonVersions": [
-                "all"
-            ],
-            "screenshots": [],
-            "section": "sec-mvgntvg9"
         }
     ],
     "statisticsUrl": "https://fury-community.yassin-s76m.workers.dev",

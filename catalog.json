@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797672414916,
+    "updated": 1797672866373,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -697,8 +697,8 @@
         {
             "id": "ipaudio7",
             "name": "IPAudio7",
-            "description": "",
-            "publisher": "",
+            "description": "لتشغيل الصوتيات وعمل مزامنه تلقائي",
+            "publisher": "Islam Salama",
             "version": "v1.0",
             "order": 30,
             "visible": true,
@@ -709,15 +709,15 @@
             "restartGui": true,
             "releaseId": "2a788000-3a6b-44ba-b3b3-e00dc3153c45",
             "files": {
-                "arm/3.9": "ipk/ipaudio7/ipaudio7_3.9_arm.ipk",
+                "aarch64/3.13": "beta-package:a1649814-9ecd-44d6-a104-f348b56f5e7d/ipaudio7_3.13_aarch64.ipk",
+                "aarch64/3.14": "beta-package:737aebdc-ac11-407d-8f06-b4a25bf72c01/ipaudio7_3.14_aarch64.ipk",
+                "aarch64/3.9": "beta-package:ecdb6e9a-2706-4ab2-82cb-16116e048cff/ipaudio7_3.9_aarch64.ipk",
                 "arm/3.13": "beta-package:a9c295e7-3aea-4fa8-8333-d6dce539a2bd/ipaudio7_3.13_arm.ipk",
                 "arm/3.14": "beta-package:9da1c787-f6ac-482f-9c20-9718f3a75e39/ipaudio7_3.14_arm.ipk",
-                "mipsel/3.9": "beta-package:26a75579-3a63-4a94-8f3e-3f52cf9f4023/ipaudio7_3.9_mipsel.ipk",
+                "arm/3.9": "ipk/ipaudio7/ipaudio7_3.9_arm.ipk",
                 "mipsel/3.13": "beta-package:19071bf5-1c02-4156-8b58-c2e9598bff27/ipaudio7_3.13_mipsel.ipk",
                 "mipsel/3.14": "beta-package:cf16e332-7c90-40e1-afb4-b676626deb09/ipaudio7_3.14_mipsel.ipk",
-                "aarch64/3.9": "beta-package:ecdb6e9a-2706-4ab2-82cb-16116e048cff/ipaudio7_3.9_aarch64.ipk",
-                "aarch64/3.13": "beta-package:a1649814-9ecd-44d6-a104-f348b56f5e7d/ipaudio7_3.13_aarch64.ipk",
-                "aarch64/3.14": "beta-package:737aebdc-ac11-407d-8f06-b4a25bf72c01/ipaudio7_3.14_aarch64.ipk"
+                "mipsel/3.9": "beta-package:26a75579-3a63-4a94-8f3e-3f52cf9f4023/ipaudio7_3.9_mipsel.ipk"
             },
             "installCommand": "",
             "commandPythonVersions": [

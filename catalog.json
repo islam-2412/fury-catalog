@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797672866373,
+    "updated": 1797674291493,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -725,6 +725,28 @@
             ],
             "screenshots": [],
             "section": ""
+        },
+        {
+            "id": "yassin-fhd",
+            "name": "Yassin-FHD",
+            "description": "سكين للرسيفرات الانيجما",
+            "publisher": "Islam Salama",
+            "version": "v. 1",
+            "order": 31,
+            "visible": true,
+            "featured": false,
+            "beta": false,
+            "package": "",
+            "icon": "",
+            "restartGui": true,
+            "releaseId": "",
+            "files": {},
+            "installCommand": "wget -q --no-check-certificate https://raw.githubusercontent.com/islam-2412/YASSIN7/refs/heads/main/fury/installer.sh -O - | /bin/sh",
+            "commandPythonVersions": [
+                "all"
+            ],
+            "screenshots": [],
+            "section": "sec-mvgocdbd"
         }
     ],
     "statisticsUrl": "https://fury-community.yassin-s76m.workers.dev",

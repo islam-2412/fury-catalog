@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797674304817,
+    "updated": 1797698586634,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -65,7 +65,7 @@
             "publisher": "Islam Salama",
             "version": "6.0",
             "order": 2,
-            "visible": true,
+            "visible": false,
             "featured": false,
             "beta": false,
             "package": "",

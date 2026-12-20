@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797773120104,
+    "updated": 1797773154096,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -738,7 +738,7 @@
             "featured": true,
             "beta": false,
             "package": "",
-            "icon": "",
+            "icon": "icons/yassin-fhd.webp",
             "restartGui": true,
             "releaseId": "",
             "files": {},

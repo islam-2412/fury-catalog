@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797871358813,
+    "updated": 1797871365104,
     "plugins": [
         {
             "id": "furybiss",
@@ -10,7 +10,7 @@
             "version": "7.2",
             "order": 1,
             "visible": true,
-            "featured": true,
+            "featured": false,
             "beta": false,
             "package": "",
             "icon": "icons/furybiss.png",

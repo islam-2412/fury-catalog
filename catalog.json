@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797827837416,
+    "updated": 1797827869830,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -495,7 +495,7 @@
             "name": "Aglare",
             "description": "",
             "publisher": "popking159",
-            "version": "8.6",
+            "version": "online",
             "order": 19,
             "visible": true,
             "featured": false,

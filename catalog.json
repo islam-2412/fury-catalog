@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797828447210,
+    "updated": 1797828471871,
     "plugins": [
         {
             "id": "furybiss",
@@ -229,7 +229,7 @@
             "name": "NCam",
             "description": "",
             "publisher": "Biko-73",
-            "version": "15.8",
+            "version": "online",
             "order": 7,
             "visible": true,
             "featured": false,

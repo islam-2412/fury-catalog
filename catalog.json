@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797828318822,
+    "updated": 1797828332841,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -732,7 +732,7 @@
             "name": "Yassin-FHD",
             "description": "سكين للرسيفرات الانيجما",
             "publisher": "Islam Salama",
-            "version": "v. 1",
+            "version": "v. 1.1",
             "order": 31,
             "visible": true,
             "featured": true,

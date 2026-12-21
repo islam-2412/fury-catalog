@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797828471871,
+    "updated": 1797828555888,
     "plugins": [
         {
             "id": "furybiss",
@@ -746,7 +746,12 @@
             "commandPythonVersions": [
                 "all"
             ],
-            "screenshots": [],
+            "screenshots": [
+                "screenshots/yassin-fhd/0c48e528-d7f2-4bd7-8ad4-1504e0a614dd.jpg",
+                "screenshots/yassin-fhd/58336bbc-7d94-4d0e-ae07-102eb94bd4b9.jpg",
+                "screenshots/yassin-fhd/4aca9d93-6a4b-4a3b-990f-265e7ce8997c.jpg",
+                "screenshots/yassin-fhd/173c6f63-7824-4c47-9141-7a2fdf4b2127.jpg"
+            ],
             "section": "sec-mvgocdbd"
         }
     ],

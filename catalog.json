@@ -1,35 +1,7 @@
 {
     "version": 1,
-    "updated": 1797828332841,
+    "updated": 1797828447210,
     "plugins": [
-        {
-            "id": "fury-fhd",
-            "name": "Fury-FHD",
-            "description": "واجهه عصريه لمعظم صور الانيجما",
-            "publisher": "Islam Salama",
-            "version": "8.7",
-            "order": 1,
-            "visible": true,
-            "featured": false,
-            "beta": false,
-            "package": "",
-            "icon": "icons/fury-fhd.png",
-            "restartGui": true,
-            "releaseId": "",
-            "files": {},
-            "installCommand": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/islam-2412/IPKS/refs/heads/main/fury/installer.sh -O - | /bin/sh",
-            "commandPythonVersions": [
-                "all"
-            ],
-            "screenshots": [
-                "screenshots/fury-fhd/ff5309d5-cb65-424c-9204-db5779d0c5fc.jpg",
-                "screenshots/fury-fhd/16afa321-e8ee-4220-89f9-9f2d1f6d3573.jpg",
-                "screenshots/fury-fhd/2027f1bc-a874-48c7-b531-27e6a6135c1f.jpg",
-                "screenshots/fury-fhd/aa4ee2a5-d024-46fb-afd6-35290990d1f2.jpg",
-                "screenshots/fury-fhd/b0e9fe49-37fa-48b2-82d4-75a6689c5c87.jpg"
-            ],
-            "section": "sec-mvgocdbd"
-        },
         {
             "id": "furybiss",
             "name": "FuryBiss",
@@ -57,6 +29,34 @@
                 "screenshots/furybiss/2fae91ca-398f-4586-b255-9a60d8cbe1fe.jpg"
             ],
             "section": "sec-mvgmubnr"
+        },
+        {
+            "id": "fury-fhd",
+            "name": "Fury-FHD",
+            "description": "واجهه عصريه لمعظم صور الانيجما",
+            "publisher": "Islam Salama",
+            "version": "9.1",
+            "order": 1,
+            "visible": true,
+            "featured": false,
+            "beta": false,
+            "package": "",
+            "icon": "icons/fury-fhd.png",
+            "restartGui": true,
+            "releaseId": "",
+            "files": {},
+            "installCommand": "wget -q \"--no-check-certificate\" https://raw.githubusercontent.com/islam-2412/IPKS/refs/heads/main/fury/installer.sh -O - | /bin/sh",
+            "commandPythonVersions": [
+                "all"
+            ],
+            "screenshots": [
+                "screenshots/fury-fhd/ff5309d5-cb65-424c-9204-db5779d0c5fc.jpg",
+                "screenshots/fury-fhd/16afa321-e8ee-4220-89f9-9f2d1f6d3573.jpg",
+                "screenshots/fury-fhd/2027f1bc-a874-48c7-b531-27e6a6135c1f.jpg",
+                "screenshots/fury-fhd/aa4ee2a5-d024-46fb-afd6-35290990d1f2.jpg",
+                "screenshots/fury-fhd/b0e9fe49-37fa-48b2-82d4-75a6689c5c87.jpg"
+            ],
+            "section": "sec-mvgocdbd"
         },
         {
             "id": "servercoloring",

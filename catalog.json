@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797951872737,
+    "updated": 1797951876784,
     "plugins": [
         {
             "id": "furybiss",
@@ -768,20 +768,20 @@
             "visible": true
         },
         {
-            "id": "sec-mvgmubnr",
-            "name": "بلاجنات-Plugins",
-            "icon": "code",
-            "style": "banner",
-            "color": 6,
-            "order": 2,
-            "visible": true
-        },
-        {
             "id": "sec-mvgocdbd",
             "name": "سكينات-Skins",
             "icon": "skin",
             "style": "list",
             "color": 0,
+            "order": 2,
+            "visible": true
+        },
+        {
+            "id": "sec-mvgmubnr",
+            "name": "بلاجنات-Plugins",
+            "icon": "code",
+            "style": "banner",
+            "color": 6,
             "order": 3,
             "visible": true
         },

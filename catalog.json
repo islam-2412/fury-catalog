@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797951876784,
+    "updated": 1797951880836,
     "plugins": [
         {
             "id": "furybiss",
@@ -759,18 +759,18 @@
     "statisticsUrl": "https://fury-community.yassin-s76m.workers.dev",
     "sections": [
         {
-            "id": "sec-mvg5h5uo",
-            "name": "EMU",
-            "icon": "globe",
+            "id": "sec-mvgocdbd",
+            "name": "سكينات-Skins",
+            "icon": "skin",
             "style": "list",
             "color": 0,
             "order": 1,
             "visible": true
         },
         {
-            "id": "sec-mvgocdbd",
-            "name": "سكينات-Skins",
-            "icon": "skin",
+            "id": "sec-mvg5h5uo",
+            "name": "EMU",
+            "icon": "globe",
             "style": "list",
             "color": 0,
             "order": 2,

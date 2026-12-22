@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1797913018514,
+    "updated": 1797915959300,
     "plugins": [
         {
             "id": "furybiss",
@@ -707,16 +707,16 @@
             "package": "enigma2-plugin-extensions-ipaudio7",
             "icon": "icons/ipaudio7.webp",
             "restartGui": true,
-            "releaseId": "3cc6f985-5556-4e37-9249-d1ab297e733c",
+            "releaseId": "30ee92d5-bd7d-4480-ac39-7eec7cf94b30",
             "files": {
                 "arm/3.9": "beta-package:b99f8d95-bce0-480f-b444-985e8e1f09b8/ipaudio7_3.9_arm.ipk",
                 "arm/3.12": "beta-package:707a8fb5-ffcb-438c-88b1-bf2ea54f2be7/ipaudio7_3.12_arm.ipk",
                 "arm/3.13": "beta-package:300a10a9-e0fe-4459-8f95-2bcccca4d458/ipaudio7_3.13_arm.ipk",
                 "arm/3.14": "beta-package:4ee85a7e-af9b-47b2-8c3d-57a70929e063/ipaudio7_3.14_arm.ipk",
-                "mipsel/3.9": "beta-package:0a52c2a2-94cd-48e6-b77e-475c3666cb6f/ipaudio7_3.9_mipsel.ipk",
-                "mipsel/3.12": "beta-package:a641f5eb-6258-4028-af7d-1cee55f50f0e/ipaudio7_3.12_mipsel.ipk",
-                "mipsel/3.13": "beta-package:0ec53427-3f8b-42fe-9803-99b7344bab5c/ipaudio7_3.13_mipsel.ipk",
-                "mipsel/3.14": "beta-package:de38d21e-4449-4f60-bea2-8f5f2126a3dc/ipaudio7_3.14_mipsel.ipk",
+                "mipsel/3.9": "beta-package:09de48fe-a26a-4ff5-ab68-21c4fabbd3bb/ipaudio7_3.9_mipsel.ipk",
+                "mipsel/3.12": "beta-package:f9b4d41a-1620-4627-8287-148dea69213e/ipaudio7_3.12_mipsel.ipk",
+                "mipsel/3.13": "beta-package:f8608ae7-a6e3-474f-be0d-394e57834015/ipaudio7_3.13_mipsel.ipk",
+                "mipsel/3.14": "beta-package:88f1e098-4ac8-4ad9-a20b-a4a3121196f4/ipaudio7_3.14_mipsel.ipk",
                 "aarch64/3.9": "beta-package:513b3660-4a24-48f6-8fc3-f67402e1da43/ipaudio7_3.9_aarch64.ipk",
                 "aarch64/3.13": "beta-package:0fb8fb79-53f0-4e70-b676-48ac16af73bd/ipaudio7_3.13_aarch64.ipk",
                 "aarch64/3.14": "beta-package:5764b5ce-9f2f-4a45-9cda-691420d66312/ipaudio7_3.14_aarch64.ipk"

@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798212013538,
+    "updated": 1798213942070,
     "plugins": [
         {
             "id": "furybiss",
@@ -134,7 +134,7 @@
             "name": "Vu+ Scan",
             "description": "",
             "publisher": "",
-            "version": "7.5",
+            "version": "7.6",
             "order": 4,
             "visible": true,
             "featured": false,
@@ -142,9 +142,9 @@
             "package": "enigma2-plugin-extensions-vuscan",
             "icon": "icons/vu-scan-beta.png",
             "restartGui": true,
-            "releaseId": "8578c0b1-4a3e-4870-b839-4fdd8b0aed37",
+            "releaseId": "3e25d006-375c-4b29-ab98-8facbcc9b7d7",
             "files": {
-                "all": "beta-package:306c17e1-04a5-484f-ac4b-3b2d2eabb6c3/enigma2-plugin-extensions-vuscan_7.5-r0_all.ipk"
+                "all": "beta-package:92943ba0-b32f-49d0-bfa9-f9c9261c67f9/enigma2-plugin-extensions-vuscan_7.6-r0_all.ipk"
             },
             "installCommand": "",
             "commandPythonVersions": [

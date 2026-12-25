@@ -1,35 +1,7 @@
 {
     "version": 1,
-    "updated": 1798227268774,
+    "updated": 1798227289973,
     "plugins": [
-        {
-            "id": "furybiss",
-            "name": "FuryBiss",
-            "description": "بلاجين مجاني لجلب الفيدات",
-            "publisher": "Islam Salama",
-            "version": "7.2",
-            "order": 1,
-            "visible": true,
-            "featured": false,
-            "beta": false,
-            "package": "",
-            "icon": "icons/furybiss.png",
-            "restartGui": true,
-            "releaseId": "",
-            "files": {},
-            "installCommand": "wget -q  \"--no-check-certificate\" https://raw.githubusercontent.com/islam-2412/FuryBiss/refs/heads/main/fury/installer.sh -O - | /bin/sh",
-            "commandPythonVersions": [
-                "all"
-            ],
-            "screenshots": [
-                "screenshots/furybiss/7723fcd4-f8b9-4dc9-9c55-72cc90134a8a.jpg",
-                "screenshots/furybiss/449f7ed7-42ab-4004-8234-518add6c39e5.jpg",
-                "screenshots/furybiss/3504920d-a0d0-42da-bca2-12e6c8a32240.jpg",
-                "screenshots/furybiss/0b7237be-ef29-488f-b5dc-0299b714ea28.jpg",
-                "screenshots/furybiss/2fae91ca-398f-4586-b255-9a60d8cbe1fe.jpg"
-            ],
-            "section": "sec-mvgmubnr"
-        },
         {
             "id": "fury-fhd",
             "name": "Fury-FHD",
@@ -57,6 +29,34 @@
                 "screenshots/fury-fhd/b0e9fe49-37fa-48b2-82d4-75a6689c5c87.jpg"
             ],
             "section": "sec-mvgocdbd"
+        },
+        {
+            "id": "furybiss",
+            "name": "FuryBiss",
+            "description": "بلاجين مجاني لجلب الفيدات",
+            "publisher": "Islam Salama",
+            "version": "7.2",
+            "order": 1,
+            "visible": true,
+            "featured": false,
+            "beta": false,
+            "package": "",
+            "icon": "icons/furybiss.webp",
+            "restartGui": true,
+            "releaseId": "",
+            "files": {},
+            "installCommand": "wget -q  \"--no-check-certificate\" https://raw.githubusercontent.com/islam-2412/FuryBiss/refs/heads/main/fury/installer.sh -O - | /bin/sh",
+            "commandPythonVersions": [
+                "all"
+            ],
+            "screenshots": [
+                "screenshots/furybiss/7723fcd4-f8b9-4dc9-9c55-72cc90134a8a.jpg",
+                "screenshots/furybiss/449f7ed7-42ab-4004-8234-518add6c39e5.jpg",
+                "screenshots/furybiss/3504920d-a0d0-42da-bca2-12e6c8a32240.jpg",
+                "screenshots/furybiss/0b7237be-ef29-488f-b5dc-0299b714ea28.jpg",
+                "screenshots/furybiss/2fae91ca-398f-4586-b255-9a60d8cbe1fe.jpg"
+            ],
+            "section": "sec-mvgmubnr"
         },
         {
             "id": "servercoloring",

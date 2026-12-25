@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798225331436,
+    "updated": 1798225344600,
     "plugins": [
         {
             "id": "furybiss",
@@ -699,7 +699,7 @@
             "name": "IPAudio7",
             "description": "لتشغيل الصوتيات وعمل مزامنه تلقائي",
             "publisher": "Islam Salama",
-            "version": "v1.0-R5",
+            "version": "v1.0-R9",
             "order": 30,
             "visible": true,
             "featured": true,

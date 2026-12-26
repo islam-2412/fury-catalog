@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798227289973,
+    "updated": 1798260574015,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -707,19 +707,19 @@
             "package": "enigma2-plugin-extensions-ipaudio7",
             "icon": "icons/ipaudio7.webp",
             "restartGui": true,
-            "releaseId": "ec1adff6-6846-4ffe-a2e1-46f72441368d",
+            "releaseId": "ee034e8d-02f3-434b-bc69-e57f41f08f2f",
             "files": {
-                "aarch64/3.13": "beta-package:87debbe4-6c57-4d78-abbf-1faef5a9b7d6/ipaudio7_3.13_aarch64.ipk",
-                "aarch64/3.14": "beta-package:ca9b2164-b9d2-4066-9193-dfeef85812b0/ipaudio7_3.14_aarch64.ipk",
-                "aarch64/3.9": "beta-package:41d31213-32d3-4a6b-897f-6b2f790a6356/ipaudio7_3.9_aarch64.ipk",
+                "arm/3.9": "beta-package:52b1a335-822e-4ff6-90c5-72c9b7642d81/ipaudio7_3.9_arm.ipk",
                 "arm/3.12": "beta-package:38fd7e64-71e7-417d-a64f-daf10bd86406/ipaudio7_3.12_arm.ipk",
                 "arm/3.13": "beta-package:3fc9c0b3-9beb-4ea1-889e-7ae0aa51edd2/ipaudio7_3.13_arm.ipk",
                 "arm/3.14": "beta-package:0aceca21-4b8d-481a-9642-689e5d60c85d/ipaudio7_3.14_arm.ipk",
-                "arm/3.9": "beta-package:52b1a335-822e-4ff6-90c5-72c9b7642d81/ipaudio7_3.9_arm.ipk",
-                "mipsel/3.12": "beta-package:f9b4d41a-1620-4627-8287-148dea69213e/ipaudio7_3.12_mipsel.ipk",
-                "mipsel/3.13": "beta-package:f8608ae7-a6e3-474f-be0d-394e57834015/ipaudio7_3.13_mipsel.ipk",
-                "mipsel/3.14": "beta-package:88f1e098-4ac8-4ad9-a20b-a4a3121196f4/ipaudio7_3.14_mipsel.ipk",
-                "mipsel/3.9": "beta-package:09de48fe-a26a-4ff5-ab68-21c4fabbd3bb/ipaudio7_3.9_mipsel.ipk"
+                "mipsel/3.9": "beta-package:1a6d22fe-f6a1-4f43-8baf-030d3b79bfc4/ipaudio7_3.9_mipsel.ipk",
+                "mipsel/3.12": "beta-package:3c5ecb11-5b5b-43ea-b91a-96fdf33fd393/ipaudio7_3.12_mipsel.ipk",
+                "mipsel/3.13": "beta-package:62f6fd09-d5c3-4eb2-a65b-e2bdf651b2f3/ipaudio7_3.13_mipsel.ipk",
+                "mipsel/3.14": "beta-package:dd7356c4-95ac-4d86-aa2c-903633fb0dbd/ipaudio7_3.14_mipsel.ipk",
+                "aarch64/3.9": "beta-package:527b1cbb-3041-45f9-bbe0-95dabbc1f31a/ipaudio7_3.9_aarch64.ipk",
+                "aarch64/3.13": "beta-package:f6d5f3f1-2143-4fe3-b586-8feccee234bc/ipaudio7_3.13_aarch64.ipk",
+                "aarch64/3.14": "beta-package:76484c9b-38ee-4962-aa0a-3d537795b68d/ipaudio7_3.14_aarch64.ipk"
             },
             "installCommand": "",
             "commandPythonVersions": [

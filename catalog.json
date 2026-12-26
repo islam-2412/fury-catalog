@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798317665889,
+    "updated": 1798321150897,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -218,6 +218,28 @@
             "releaseId": "",
             "files": {},
             "installCommand": "wget https://raw.githubusercontent.com/biko-73/Sherlockmod/main/installer.sh -O - | /bin/sh",
+            "commandPythonVersions": [
+                "all"
+            ],
+            "screenshots": [],
+            "section": "sec-mvgmubnr"
+        },
+        {
+            "id": "mytranslator",
+            "name": "MyTranslator",
+            "description": "بلاجين ترجمه",
+            "publisher": "Ismail El Kholy",
+            "version": "online",
+            "order": 6,
+            "visible": true,
+            "featured": false,
+            "beta": false,
+            "package": "",
+            "icon": "icons/mytranslator.webp",
+            "restartGui": true,
+            "releaseId": "",
+            "files": {},
+            "installCommand": "wget -O /tmp/enigma2-plugin-extensions-mytranslator_1.85.ipk \"https://github.com/ismailelkhooly/Ismail-/releases/download/v1.85/enigma2-plugin-extensions-mytranslator_1.85.ipk\" && opkg update && opkg install --force-overwrite /tmp/enigma2-plugin-extensions-mytranslator_1.85.ipk",
             "commandPythonVersions": [
                 "all"
             ],

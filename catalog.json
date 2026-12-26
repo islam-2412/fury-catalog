@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798312420941,
+    "updated": 1798317665889,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -699,7 +699,7 @@
             "name": "IPAudio7",
             "description": "لتشغيل الصوتيات وعمل مزامنه تلقائي",
             "publisher": "Islam Salama",
-            "version": "v1.0-R9",
+            "version": "v2.0-R1",
             "order": 30,
             "visible": true,
             "featured": true,
@@ -707,19 +707,13 @@
             "package": "enigma2-plugin-extensions-ipaudio7",
             "icon": "icons/ipaudio7.webp",
             "restartGui": true,
-            "releaseId": "ec396b22-882c-4755-813b-cc23e9252a00",
+            "releaseId": "5e9466e1-3831-4a23-95a9-8fa1eb381257",
             "files": {
-                "arm/3.9": "beta-package:52b1a335-822e-4ff6-90c5-72c9b7642d81/ipaudio7_3.9_arm.ipk",
-                "arm/3.12": "beta-package:38fd7e64-71e7-417d-a64f-daf10bd86406/ipaudio7_3.12_arm.ipk",
-                "arm/3.13": "beta-package:3fc9c0b3-9beb-4ea1-889e-7ae0aa51edd2/ipaudio7_3.13_arm.ipk",
-                "arm/3.14": "beta-package:0aceca21-4b8d-481a-9642-689e5d60c85d/ipaudio7_3.14_arm.ipk",
-                "mipsel/3.9": "beta-package:1a6d22fe-f6a1-4f43-8baf-030d3b79bfc4/ipaudio7_3.9_mipsel.ipk",
-                "mipsel/3.12": "beta-package:3c5ecb11-5b5b-43ea-b91a-96fdf33fd393/ipaudio7_3.12_mipsel.ipk",
-                "mipsel/3.13": "beta-package:62f6fd09-d5c3-4eb2-a65b-e2bdf651b2f3/ipaudio7_3.13_mipsel.ipk",
-                "mipsel/3.14": "beta-package:dd7356c4-95ac-4d86-aa2c-903633fb0dbd/ipaudio7_3.14_mipsel.ipk",
-                "aarch64/3.9": "beta-package:527b1cbb-3041-45f9-bbe0-95dabbc1f31a/ipaudio7_3.9_aarch64.ipk",
-                "aarch64/3.13": "beta-package:f6d5f3f1-2143-4fe3-b586-8feccee234bc/ipaudio7_3.13_aarch64.ipk",
-                "aarch64/3.14": "beta-package:3ad3a01e-5920-4e87-90a4-22a821482897/ipaudio7_3.14_aarch64.ipk"
+                "arm/3.13": "beta-package:0ff820da-bba1-489a-a639-381130c721d2/ipaudio7_3.13_arm.ipk",
+                "arm/3.14": "beta-package:9a40c6f5-c7af-40ff-83fc-289fcabe30d8/ipaudio7_3.14_arm.ipk",
+                "mipsel/3.13": "beta-package:ca7e1dd6-305f-421a-949b-150edbb59e2d/ipaudio7_3.13_mipsel.ipk",
+                "aarch64/3.13": "beta-package:e48c4742-0cc0-42fc-a7e9-50077726afd9/ipaudio7_3.13_aarch64.ipk",
+                "aarch64/3.14": "beta-package:cb0f7176-52b0-41e4-8fc7-876bec8bfb2e/ipaudio7_3.14_aarch64.ipk"
             },
             "installCommand": "",
             "commandPythonVersions": [

@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798260574015,
+    "updated": 1798262347331,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -35,7 +35,7 @@
             "name": "FuryBiss",
             "description": "بلاجين مجاني لجلب الفيدات",
             "publisher": "Islam Salama",
-            "version": "7.2",
+            "version": "7.3",
             "order": 1,
             "visible": true,
             "featured": false,

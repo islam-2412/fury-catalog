@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798321150897,
+    "updated": 1798321943419,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -729,11 +729,12 @@
             "package": "enigma2-plugin-extensions-ipaudio7",
             "icon": "icons/ipaudio7.webp",
             "restartGui": true,
-            "releaseId": "5e9466e1-3831-4a23-95a9-8fa1eb381257",
+            "releaseId": "17109342-5d73-429f-9bd3-7c5becb2f3a2",
             "files": {
                 "arm/3.13": "beta-package:0ff820da-bba1-489a-a639-381130c721d2/ipaudio7_3.13_arm.ipk",
                 "arm/3.14": "beta-package:9a40c6f5-c7af-40ff-83fc-289fcabe30d8/ipaudio7_3.14_arm.ipk",
                 "mipsel/3.13": "beta-package:ca7e1dd6-305f-421a-949b-150edbb59e2d/ipaudio7_3.13_mipsel.ipk",
+                "mipsel/3.14": "beta-package:4c67a112-e834-4789-8ef5-b737c5e79b8e/ipaudio7_3.14_mipsel.ipk",
                 "aarch64/3.13": "beta-package:e48c4742-0cc0-42fc-a7e9-50077726afd9/ipaudio7_3.13_aarch64.ipk",
                 "aarch64/3.14": "beta-package:cb0f7176-52b0-41e4-8fc7-876bec8bfb2e/ipaudio7_3.14_aarch64.ipk"
             },

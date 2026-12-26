@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798267897858,
+    "updated": 1798312420941,
     "plugins": [
         {
             "id": "fury-fhd",
@@ -707,7 +707,7 @@
             "package": "enigma2-plugin-extensions-ipaudio7",
             "icon": "icons/ipaudio7.webp",
             "restartGui": true,
-            "releaseId": "ee034e8d-02f3-434b-bc69-e57f41f08f2f",
+            "releaseId": "ec396b22-882c-4755-813b-cc23e9252a00",
             "files": {
                 "arm/3.9": "beta-package:52b1a335-822e-4ff6-90c5-72c9b7642d81/ipaudio7_3.9_arm.ipk",
                 "arm/3.12": "beta-package:38fd7e64-71e7-417d-a64f-daf10bd86406/ipaudio7_3.12_arm.ipk",
@@ -719,7 +719,7 @@
                 "mipsel/3.14": "beta-package:dd7356c4-95ac-4d86-aa2c-903633fb0dbd/ipaudio7_3.14_mipsel.ipk",
                 "aarch64/3.9": "beta-package:527b1cbb-3041-45f9-bbe0-95dabbc1f31a/ipaudio7_3.9_aarch64.ipk",
                 "aarch64/3.13": "beta-package:f6d5f3f1-2143-4fe3-b586-8feccee234bc/ipaudio7_3.13_aarch64.ipk",
-                "aarch64/3.14": "beta-package:76484c9b-38ee-4962-aa0a-3d537795b68d/ipaudio7_3.14_aarch64.ipk"
+                "aarch64/3.14": "beta-package:3ad3a01e-5920-4e87-90a4-22a821482897/ipaudio7_3.14_aarch64.ipk"
             },
             "installCommand": "",
             "commandPythonVersions": [

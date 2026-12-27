@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798373120648,
+    "updated": 1798376777611,
     "plugins": [
         {
             "id": "furybiss",
@@ -699,7 +699,7 @@
             "publisher": "",
             "version": "r16",
             "order": 29,
-            "visible": false,
+            "visible": true,
             "featured": false,
             "beta": true,
             "package": "enigma2-plugin-skins-fury-fhd",

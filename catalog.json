@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798376962493,
+    "updated": 1798376969554,
     "plugins": [
         {
             "id": "furybiss",
@@ -779,7 +779,7 @@
             "publisher": "ISLAM SALAMA",
             "version": "V. 10",
             "order": 32,
-            "visible": false,
+            "visible": true,
             "featured": false,
             "beta": true,
             "package": "enigma2-plugin-skins-yassin-fhd",

@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798377307252,
+    "updated": 1798377332296,
     "plugins": [
         {
             "id": "furybiss",
@@ -752,7 +752,7 @@
             "publisher": "Islam Salama",
             "version": "v. 1.1",
             "order": 31,
-            "visible": true,
+            "visible": false,
             "featured": true,
             "beta": false,
             "package": "",

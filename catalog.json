@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798377332296,
+    "updated": 1798377739590,
     "plugins": [
         {
             "id": "furybiss",
@@ -777,7 +777,7 @@
             "name": "YASSIN-FHD",
             "description": "",
             "publisher": "ISLAM SALAMA",
-            "version": "V. 10",
+            "version": "V3.0",
             "order": 32,
             "visible": true,
             "featured": false,
@@ -785,16 +785,16 @@
             "package": "enigma2-plugin-skins-yassin-fhd",
             "icon": "",
             "restartGui": true,
-            "releaseId": "a1acebfb-3073-49d1-bc6e-32410573d5d5",
+            "releaseId": "319d5941-813a-4675-a5c9-fa13fa1a209e",
             "files": {
-                "all": "beta-package:dda83a57-f15f-4d69-a972-2da5cb4727ee/enigma2-plugin-skins-yassin-fhd_1.11-r185.76_all.ipk"
+                "all": "beta-package:0ee864bf-7b85-4688-ae0c-14486449feea/enigma2-plugin-skins-yassin-fhd_1.11-r185.76_all.ipk"
             },
             "installCommand": "",
             "commandPythonVersions": [
                 "all"
             ],
             "screenshots": [],
-            "section": ""
+            "section": "sec-mvgocdbd"
         }
     ],
     "statisticsUrl": "https://fury-community.yassin-s76m.workers.dev",

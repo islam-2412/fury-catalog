@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798377739590,
+    "updated": 1798377781318,
     "plugins": [
         {
             "id": "furybiss",
@@ -794,7 +794,7 @@
                 "all"
             ],
             "screenshots": [],
-            "section": "sec-mvgocdbd"
+            "section": ""
         }
     ],
     "statisticsUrl": "https://fury-community.yassin-s76m.workers.dev",

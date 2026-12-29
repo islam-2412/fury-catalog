@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798453976498,
+    "updated": 1798580811633,
     "plugins": [
         {
             "id": "furybiss",
@@ -136,7 +136,7 @@
             "publisher": "",
             "version": "7.6",
             "order": 4,
-            "visible": false,
+            "visible": true,
             "featured": false,
             "beta": true,
             "package": "enigma2-plugin-extensions-vuscan",

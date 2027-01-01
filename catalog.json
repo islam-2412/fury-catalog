@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798830734034,
+    "updated": 1798830827046,
     "plugins": [
         {
             "id": "furybiss",
@@ -90,7 +90,7 @@
             "publisher": "Islam Salama",
             "version": "V1.0-R1",
             "order": 2,
-            "visible": true,
+            "visible": false,
             "featured": true,
             "beta": false,
             "package": "enigma2-plugin-extensions-yassin7",

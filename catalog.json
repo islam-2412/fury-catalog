@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798616477698,
+    "updated": 1798830704554,
     "plugins": [
         {
             "id": "furybiss",
@@ -82,6 +82,31 @@
                 "screenshots/servercoloring/65b2ec71-018d-47b7-9136-6e42c0932c01.png"
             ],
             "section": "sec-mvgmubnr"
+        },
+        {
+            "id": "yassin7",
+            "name": "YASSIN7",
+            "description": "لتشغيل ملفات iptv وملف البورتلات",
+            "publisher": "Islam Salama",
+            "version": "V1.0-R1",
+            "order": 2,
+            "visible": true,
+            "featured": false,
+            "beta": false,
+            "package": "enigma2-plugin-extensions-yassin7",
+            "icon": "icons/yassin7-2e5c6e68.webp",
+            "restartGui": true,
+            "releaseId": "919dbc9b-572d-4d7e-accb-61f9e05286dc",
+            "files": {
+                "arm/3.13": "beta-package:66d8ee19-cc11-4c41-90a0-cafcbd36e6ba/yassin7_3.13_arm.ipk",
+                "arm/3.14": "beta-package:7346f9b9-788a-41e8-a01c-ea0c2e530f16/yassin7_3.14_arm.ipk"
+            },
+            "installCommand": "",
+            "commandPythonVersions": [
+                "all"
+            ],
+            "screenshots": [],
+            "section": ""
         },
         {
             "id": "furycaster",

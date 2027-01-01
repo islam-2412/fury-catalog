@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": 1798830704554,
+    "updated": 1798830734034,
     "plugins": [
         {
             "id": "furybiss",
@@ -91,7 +91,7 @@
             "version": "V1.0-R1",
             "order": 2,
             "visible": true,
-            "featured": false,
+            "featured": true,
             "beta": false,
             "package": "enigma2-plugin-extensions-yassin7",
             "icon": "icons/yassin7-2e5c6e68.webp",
@@ -106,7 +106,7 @@
                 "all"
             ],
             "screenshots": [],
-            "section": ""
+            "section": "sec-mvgmubnr"
         },
         {
             "id": "furycaster",
